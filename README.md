@@ -1,44 +1,104 @@
-# Legal Aid — Supreme Court Judgments Project
+# ⚖️ Nexus Legal AI
 
-This repository contains tools to extract, enrich, summarize, and analyze Supreme Court judgments (India). It includes scripts to extract text from PDFs, enrich metadata, run NLP summarization, and build basic ML models.
+### Agentic AI-Powered Legal Research & Assistance Platform
 
-## Structure
+Nexus Legal AI is a full-stack intelligent legal assistance platform designed to simplify Indian legal research, analyze Supreme Court judgments, process legal documents, and provide context-aware conversational assistance.
 
-- `archive/` — raw PDF judgments (not checked into git)
-- `data/` — processed datasets and outputs (not checked into git)
-- `src/` — source scripts
+The platform combines Agentic AI, Retrieval-Augmented Generation (RAG), Natural Language Processing, and Machine Learning to make legal information more accessible.
 
-## Quick start
+**🔗 Live Demo:** [nexus-legal-ai.vercel.app](https://nexus-legal-ai.vercel.app)
 
-1. Create and activate a Python virtual environment
+---
 
-```powershell
-python -m venv venv
-venv\Scripts\Activate.ps1
+## Key Features
+
+- **Agentic Legal Assistant** — AI-powered conversational assistance for Indian legal queries.
+- **Retrieval-Augmented Generation** — Retrieves relevant legal information to support contextual responses.
+- **Supreme Court Judgment Analysis** — Assists in understanding complex judgments and legal precedents.
+- **Persistent Conversational Memory** — Maintains conversation context using PostgreSQL-backed checkpointing.
+- **Legal Document Processing** — Processes legal documents for analysis and summarization.
+- **Legal Draft Generation** — Assists users in drafting legal notices and other legal documents.
+- **Intelligent Summarization** — Uses NLP and transformer-based models to simplify lengthy legal content.
+- **Rate Limiting** — Database-backed request quotas to manage API consumption.
+- **Cloud Deployment** — Hosted on Vercel with Supabase-backed persistence.
+
+---
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | Next.js, React.js, TypeScript, Tailwind CSS |
+| Backend | Python, FastAPI |
+| Agentic AI | LangGraph |
+| LLM Inference | Groq API |
+| RAG | ChromaDB, MiniLM Embeddings, ONNX |
+| Machine Learning | Scikit-learn |
+| NLP | Transformers, T5-small |
+| Database | PostgreSQL, Supabase |
+| Deployment | Docker, Vercel |
+| Version Control | Git, GitHub |
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[User] --> B[Next.js Frontend]
+    B --> C[FastAPI Backend]
+    C --> D[Request Validation and Rate Limiting]
+    D --> E[LangGraph Agent]
+    E --> F[Groq LLM]
+    E --> G[Legal Research and RAG]
+    E --> H[Document Processing and NLP]
+    G --> I[ChromaDB Vector Store]
+    G --> J[MiniLM Embeddings]
+    E <--> K[Supabase PostgreSQL]
+    K --> L[Conversation Checkpoints]
+    D <--> M[Chat Quota Table]
+    F --> N[Response Generation]
+    G --> N
+    H --> N
+    N --> B
 ```
 
-2. Install dependencies
+---
 
-```powershell
-pip install -r requirements.txt
-```
+## How It Works
 
-3. Run the pipeline
+1. The user submits a legal query through the Next.js interface.
+2. FastAPI receives and validates the request.
+3. The backend checks the applicable request quota.
+4. The LangGraph agent processes the query and selects relevant capabilities.
+5. Legal information is retrieved through the RAG pipeline when applicable.
+6. Groq-powered inference generates a contextual response.
+7. PostgreSQL-backed checkpointing supports persistent conversation memory.
+8. The generated response is returned to the user.
 
-```powershell
-python src\pdf_to_csv.py
-python src\enriched_metadata.py
-python src\nlp_models.py
-python src\ml_data.py
-python src\classification_evaluation.py
-python src\visualize_results.py
-```
+---
 
-## Notes
+## Core AI Components
 
-- Large files and PDFs are excluded via `.gitignore`.
-- For GPU usage, you will need a compatible GPU and drivers; some libraries (cuML) are Linux-only.
+### Agentic AI
 
-## License
+LangGraph enables coordinated AI workflows and tool-based processing for legal assistance.
 
-MIT
+### Retrieval-Augmented Generation
+
+The retrieval pipeline combines vector search with semantic embeddings to provide relevant legal context for response generation.
+
+### Natural Language Processing
+
+Transformer-based models and NLP techniques support legal text processing, information extraction and summarization.
+
+### Persistent Memory
+
+Supabase PostgreSQL stores conversation checkpoints, allowing the application to maintain context across interactions.
+
+---
+
+## Project Structure
+
+```text
+Nexus-Legal
