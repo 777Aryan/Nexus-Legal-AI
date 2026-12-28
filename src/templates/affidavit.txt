@@ -1,0 +1,20 @@
+GENERAL AFFIDAVIT
+
+I, {{ party1_name }}{{ age }}, residing at {{ party1_address }}, solemnly affirm the following:
+
+Purpose: {{ purpose }}
+
+Statement:
+{{ statement }}
+
+VERIFICATION
+I verify that the statement above is true to the best of my knowledge and belief.
+
+Place: {{ jurisdiction }}
+Date: {{ date }}
+
+Deponent: {{ party1_name }}
+Signature: __________________________
+
+Sworn or affirmed before: __________________________
+Signature and seal: ________________________________

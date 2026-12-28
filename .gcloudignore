@@ -1,0 +1,17 @@
+.gcloudignore
+.git
+.github
+**/.env
+**/.env.*
+.venv
+**/node_modules
+**/.next
+**/out
+**/__pycache__
+**/*.pyc
+**/*.tsbuildinfo
+.DS_Store
+**/.DS_Store
+data/models/nltk
+data/public_judgments/*.parquet
+data/**/.*.tmp

@@ -1,0 +1,22 @@
+LEGAL PETITION
+
+Court: {{ court }}
+Case number: {{ case_number }}
+Filed on: {{ date }}
+
+Petitioner:
+{{ party1_name }}
+{{ party1_address }}
+
+Respondent:
+{{ party2_name }}
+{{ party2_address }}
+
+Facts:
+{{ facts }}
+
+Relief sought:
+{{ relief_sought }}
+
+______________________
+Petitioner Signature

@@ -1,0 +1,40 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+Effective date: {{ date }}
+
+Party A: {{ party1_name }}
+Address: {{ party1_address }}
+
+Party B: {{ party2_name }}
+Address: {{ party2_address }}
+
+1. PURPOSE AND ROLES
+The parties may exchange confidential information for {{ purpose }} (the "Purpose"). Each party is a Disclosing Party when it shares information and a Receiving Party when it receives information under this Agreement.
+
+2. CONFIDENTIAL INFORMATION
+Confidential Information is non-public information disclosed in connection with the Purpose that is marked confidential or whose nature or circumstances reasonably indicate confidentiality.
+
+3. MUTUAL OBLIGATIONS
+Each Receiving Party shall use Confidential Information solely for the Purpose, protect it with reasonable care, and share it only with representatives who need it for the Purpose and are bound by confidentiality obligations. Each Receiving Party is responsible for its representatives' compliance.
+
+4. EXCLUSIONS AND REQUIRED DISCLOSURE
+These obligations do not cover information that is public without breach, already lawfully known to the Receiving Party, independently developed, or lawfully obtained without a duty of confidentiality. A Receiving Party may disclose information to the extent required by law and shall give prompt notice where legally permitted.
+
+5. DURATION
+The confidentiality obligations apply for {{ term_years }} year(s) from the effective date.
+
+6. RETURN OR DESTRUCTION
+On written request, each Receiving Party shall return or destroy the other party's Confidential Information, except copies it must retain by law. Retained copies remain subject to this Agreement.
+
+7. GOVERNING LAW AND JURISDICTION
+The laws of India govern this Agreement. Courts at {{ jurisdiction }} shall have exclusive jurisdiction over disputes arising from it.
+
+SIGNATURES
+
+For {{ party1_name }}
+Signature: __________________________
+Date: ______________________________
+
+For {{ party2_name }}
+Signature: __________________________
+Date: ______________________________

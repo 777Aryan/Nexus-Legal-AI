@@ -1,0 +1,77 @@
+# Virtual environments
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Data and large files
+/data/
+/archive/
+/data_*/
+
+# Models, checkpoints
+/models/
+*.pkl
+*.joblib
+
+# Logs and outputs
+*.log
+*.csv
+/data/outputs/
+/output/
+src/outputs/
+
+# Hugging Face cache
+cache/
+.cache/
+
+# pipenv
+Pipfile.lock
+
+# pyenv
+.python-version
+
+# wheel
+*.whl
+
+# other
+.coverage
+.pytest_cache/
+
+# Ignore local notebook checkpoints and temporary files
+*.tmp
+*.bak
+
+# Windows specific
+desktop.ini
+
+# Secrets
+secrets.json
+.env
+.env.*
+!.env.example
+
+# Don't accidentally commit large datasets
+**/data/**
+**/archive/**
+.vercel
+.env*
+
+# Protect production credentials
+env.production

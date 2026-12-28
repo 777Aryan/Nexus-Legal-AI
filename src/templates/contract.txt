@@ -1,0 +1,28 @@
+CONTRACT AGREEMENT
+
+Agreement date: {{ date }}
+
+Party A:
+{{ party1_name }}
+{{ party1_address }}
+
+Party B:
+{{ party2_name }}
+{{ party2_address }}
+
+Scope of work:
+{{ scope }}
+
+Delivery deadline: {{ delivery_deadline }}
+Total fee: {{ fee }}
+Payment terms: {{ payment_terms }}
+
+Terms:
+1. Both parties agree to act in good faith.
+2. Each party shall perform its obligations in accordance with this Agreement.
+3. Breach of the agreed terms may lead to termination.
+
+Signatures:
+
+______________________        ______________________
+Party A                       Party B

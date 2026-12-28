@@ -1,0 +1,39 @@
+EMPLOYMENT AGREEMENT
+
+Agreement date: {{ date }}
+
+EMPLOYER
+Name: {{ party1_name }}
+Address: {{ party1_address }}
+
+EMPLOYEE
+Name: {{ party2_name }}
+Address: {{ party2_address }}
+
+1. APPOINTMENT
+The Employer appoints the Employee as {{ job_title }}, starting on {{ start_date }}. The work location is {{ work_location }}.{{ probation_clause }}
+
+2. DUTIES
+The Employee shall perform the duties reasonably assigned to the role.
+
+3. COMPENSATION
+Agreed compensation: {{ salary }}.
+
+4. CONFIDENTIALITY
+The Employee shall protect confidential information obtained through employment and use it only as authorized for work or as required by law.
+
+5. TERMINATION
+Agreed notice period: {{ notice_period }}.
+
+6. GOVERNING LAW
+This Agreement is governed by the laws of India.{{ jurisdiction_clause }}
+
+SIGNATURES
+
+For {{ party1_name }}
+Signature: __________________________
+Date: ______________________________
+
+{{ party2_name }}
+Signature: __________________________
+Date: ______________________________

@@ -1,0 +1,24 @@
+LEGAL DEMAND NOTICE
+
+Date: {{ date }}
+
+TO:
+{{ party2_name }}
+{{ party2_address }}
+
+FROM:
+{{ party1_name }}
+{{ party1_address }}
+
+Subject: {{ purpose }}
+
+{{ reference }}Dear {{ party2_name }},
+
+{{ party1_name }} requests payment of {{ amount_due }} in connection with the matter described above. Please make payment within {{ cure_days }} days of receiving this notice.
+
+{{ notice_cost }}If you dispute the demand or have already made payment, please contact the sender at the address above.
+
+Sincerely,
+
+____________________________________
+For {{ party1_name }}
